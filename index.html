@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Infynora — Innovate Beyond Infinity</title>
+  <meta name="description" content="Infynora builds AI applications, pharma solutions, attendance management systems, AI chatbots, and end-to-end enterprise software."/>
+  <meta name="keywords" content="AI applications, pharma software, attendance management, AI chatbots, web development, Infynora"/>
+  <meta property="og:title" content="Infynora — Innovate Beyond Infinity"/>
+  <meta property="og:description" content="Transforming industries with AI-powered solutions and intelligent digital experiences."/>
+  <link rel="icon" type="image/png" href="assets/logo.png"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- Canvas Particles -->
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- Animated background blobs -->
+  <div class="blob-wrap" aria-hidden="true">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+    <div class="blob blob-4"></div>
+  </div>
+
+  <!-- ════════════════ NAVBAR ════════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo" id="nav-logo">
+        <img src="assets/logo.png" alt="Infynora Logo" class="nav-logo-img"/>
+        <span class="logo-text">Infy<span class="logo-acc">nora</span></span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active" id="nl-home">Home</a></li>
+        <li><a href="#about" class="nav-link" id="nl-about">About</a></li>
+        <li><a href="#services" class="nav-link" id="nl-services">Services</a></li>
+        <li><a href="#why-us" class="nav-link" id="nl-why">Why Us</a></li>
+        <li><a href="#contact" class="nav-link" id="nl-contact">Contact</a></li>
+      </ul>
+
+      <a href="#contact" class="nav-cta" id="nav-cta">Get Started →</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ════════════════ HERO ════════════════ -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-grid"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-pulse"></span>
+        Next-Gen AI &amp; Software Company
+      </div>
+
+      <h1 class="hero-title">
+        <span class="title-line">Innovate</span>
+        <span class="title-line title-glow">Beyond Infinity</span>
+      </h1>
+
+      <p class="hero-sub">
+        Infynora builds smart pharma apps, biometric attendance systems,
+        AI chatbots, and custom enterprise software.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#services" class="btn btn-glow-cyan" id="hero-btn-services">
+          Explore Services
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#contact" class="btn btn-outline" id="hero-btn-contact">Talk to Us</a>
+      </div>
+
+      <div class="hero-tags">
+        <span class="hero-tag"><span class="htag-dot" style="background:#00d4ff"></span>Pharma Apps</span>
+        <span class="hero-tag"><span class="htag-dot" style="background:#9b5de5"></span>AI Chatbots</span>
+        <span class="hero-tag"><span class="htag-dot" style="background:#f72585"></span>Attendance Mgmt</span>
+        <span class="hero-tag"><span class="htag-dot" style="background:#ffd166"></span>AI Applications</span>
+        <span class="hero-tag"><span class="htag-dot" style="background:#06d6a0"></span>Web Dev</span>
+        <span class="hero-tag"><span class="htag-dot" style="background:#ff8c42"></span>End-to-End</span>
+      </div>
+    </div>
+
+    <div class="scroll-hint">
+      <div class="scroll-mouse"><div class="scroll-dot"></div></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ════════════════ MARQUEE ════════════════ -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <div class="marquee-inner">
+        <span class="mq-item">Pharma Applications</span><span class="mq-dot">✦</span>
+        <span class="mq-item">AI Chatbots</span><span class="mq-dot">✦</span>
+        <span class="mq-item">Attendance Management</span><span class="mq-dot">✦</span>
+        <span class="mq-item">AI Applications</span><span class="mq-dot">✦</span>
+        <span class="mq-item">Premium Websites</span><span class="mq-dot">✦</span>
+        <span class="mq-item">End-to-End Solutions</span><span class="mq-dot">✦</span>
+        <span class="mq-item">Digital Transformation</span><span class="mq-dot">✦</span>
+        <span class="mq-item">Enterprise Software</span><span class="mq-dot">✦</span>
+        <span class="mq-item">Pharma Applications</span><span class="mq-dot">✦</span>
+        <span class="mq-item">AI Chatbots</span><span class="mq-dot">✦</span>
+        <span class="mq-item">Attendance Management</span><span class="mq-dot">✦</span>
+        <span class="mq-item">AI Applications</span><span class="mq-dot">✦</span>
+        <span class="mq-item">Premium Websites</span><span class="mq-dot">✦</span>
+        <span class="mq-item">End-to-End Solutions</span><span class="mq-dot">✦</span>
+        <span class="mq-item">Digital Transformation</span><span class="mq-dot">✦</span>
+        <span class="mq-item">Enterprise Software</span><span class="mq-dot">✦</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ════════════════ ABOUT ════════════════ -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+
+        <div class="about-vis reveal-l">
+          <div class="about-vis-inner">
+            <div class="spin-ring sr1"></div>
+            <div class="spin-ring sr2"></div>
+            <div class="spin-ring sr3"></div>
+
+            <div class="about-logo-box">
+              <img src="assets/logo.png" alt="Infynora Logo" class="about-logo-img" id="about-logo-img"
+                onerror="this.src='assets/logo.jpg'"/>
+              <div class="about-brand-name">Infynora</div>
+              <div class="about-tagline-small">Innovate Beyond Infinity</div>
+            </div>
+
+            <div class="chip chip-1">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
+              AI-Powered
+            </div>
+            <div class="chip chip-2">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              Enterprise Ready
+            </div>
+            <div class="chip chip-3">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+              Fast Delivery
+            </div>
+            <div class="chip chip-4">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              Secure
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content reveal-r">
+          <div class="section-label label-cyan">About Infynora</div>
+          <h2 class="section-title">We Build the <span class="gt-cyan">Future</span> of Digital Innovation</h2>
+          <p class="about-p">
+            Infynora is a next-generation technology company where deep industry expertise meets cutting-edge AI.
+            We engineer solutions that don't just meet expectations — they redefine them.
+          </p>
+          <p class="about-p">
+            From FDA-compliant pharma platforms and real-time AI chatbots to seamless attendance systems
+            and full-stack enterprise apps — every product we create is precision-engineered for your success.
+          </p>
+
+          <div class="about-pillars">
+            <div class="pillar">
+              <div class="pillar-icon pi-cyan">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+              </div>
+              <div>
+                <h4>Rapid Delivery</h4>
+                <p>Agile sprints for fast time-to-market without compromising quality</p>
+              </div>
+            </div>
+            <div class="pillar">
+              <div class="pillar-icon pi-pink">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+              <div>
+                <h4>Secure &amp; Scalable</h4>
+                <p>Bank-grade security with cloud-native microservices architecture</p>
+              </div>
+            </div>
+            <div class="pillar">
+              <div class="pillar-icon pi-teal">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01"/></svg>
+              </div>
+              <div>
+                <h4>Client-First Culture</h4>
+                <p>Dedicated support and long-term partnership beyond go-live</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════ SERVICES ════════════════ -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label label-pink">What We Build</div>
+        <h2 class="section-title">Our <span class="gt-pink">Premium</span> Services</h2>
+        <p class="section-desc">Seven capabilities engineered for performance and scale.</p>
+      </div>
+
+      <div class="services-grid">
+
+        <!-- 01 Pharma -->
+        <div class="svc-card svc-c1 reveal" id="svc-pharma">
+          <div class="svc-bar sb-cyan"></div>
+          <div class="svc-img-wrap">
+            <img src="assets/pharma.jpg" alt="Pharma Applications" class="svc-img" loading="lazy"/>
+            <div class="svc-img-overlay"></div>
+            <span class="svc-num">01</span>
+          </div>
+          <div class="svc-body">
+            <div class="svc-icon si-cyan">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 3H5a2 2 0 00-2 2v4m6-6h10a2 2 0 012 2v4M9 3v18m0 0h10a2 2 0 002-2V9M9 21H5a2 2 0 01-2-2V9m0 0h18"/></svg>
+            </div>
+            <h3 class="svc-title">Pharma Applications</h3>
+            <p class="svc-desc">Compliance-ready software for drug tracking and clinical workflows.</p>
+            <ul class="svc-feats">
+              <li>Drug inventory &amp; tracking</li>
+              <li>FDA / WHO compliance</li>
+              <li>Clinical trial tools</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 02 Attendance -->
+        <div class="svc-card svc-c2 reveal" id="svc-attendance">
+          <div class="svc-bar sb-pink"></div>
+          <div class="svc-img-wrap">
+            <img src="assets/attendance.jpg" alt="Attendance Management" class="svc-img" loading="lazy"/>
+            <div class="svc-img-overlay"></div>
+            <span class="svc-num">02</span>
+          </div>
+          <div class="svc-body">
+            <div class="svc-icon si-pink">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            </div>
+            <h3 class="svc-title">Attendance Management</h3>
+            <p class="svc-desc">Biometric, Face-ID, and GPS check-in software with HR reporting.</p>
+            <ul class="svc-feats">
+              <li>Face &amp; biometric scan</li>
+              <li>GPS geo-fencing</li>
+              <li>Payroll sync</li>
+            </ul>
+            <button type="button" class="svc-demo-btn svc-demo-pink" data-demo="attendance">
+              <span class="demo-pulse"></span>
+              <span>See Demo</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- 03 AI Chatbots — FEATURED -->
+        <div class="svc-card svc-c3 reveal" id="svc-chatbot">
+          <div class="svc-bar sb-teal"></div>
+          <div class="svc-img-wrap">
+            <img src="assets/chatbot.jpg" alt="AI Chatbots" class="svc-img" loading="lazy"/>
+            <div class="svc-img-overlay"></div>
+            <span class="svc-num">03</span>
+            <span class="svc-featured-badge">⭐ Featured</span>
+          </div>
+          <div class="svc-body">
+            <div class="svc-icon si-teal">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+            </div>
+            <h3 class="svc-title">AI Chatbots</h3>
+            <p class="svc-desc">24/7 LLM assistants for customer support, leads, and helpdesks.</p>
+            <ul class="svc-feats">
+              <li>LLM conversations</li>
+              <li>Multi-channel chat</li>
+              <li>Custom knowledge base</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 04 AI Applications -->
+        <div class="svc-card svc-c4 reveal" id="svc-ai">
+          <div class="svc-bar sb-violet"></div>
+          <div class="svc-img-wrap">
+            <img src="assets/ai_apps.jpg" alt="AI Applications" class="svc-img" loading="lazy"/>
+            <div class="svc-img-overlay"></div>
+            <span class="svc-num">04</span>
+          </div>
+          <div class="svc-body">
+            <div class="svc-icon si-violet">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
+            </div>
+            <h3 class="svc-title">AI Applications</h3>
+            <p class="svc-desc">Custom ML, computer vision, and smart automation apps.</p>
+            <ul class="svc-feats">
+              <li>Predictive analytics &amp; ML</li>
+              <li>Computer vision</li>
+              <li>NLP &amp; automation</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 05 Premium Websites -->
+        <div class="svc-card svc-c5 reveal" id="svc-web">
+          <div class="svc-bar sb-orange"></div>
+          <div class="svc-img-wrap">
+            <img src="assets/web_dev.jpg" alt="Premium Websites" class="svc-img" loading="lazy"/>
+            <div class="svc-img-overlay"></div>
+            <span class="svc-num">05</span>
+          </div>
+          <div class="svc-body">
+            <div class="svc-icon si-orange">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            </div>
+            <h3 class="svc-title">Premium Websites</h3>
+            <p class="svc-desc">Fast, responsive websites and SaaS portals built to convert.</p>
+            <ul class="svc-feats">
+              <li>Modern UI/UX design</li>
+              <li>SEO &amp; speed tuned</li>
+              <li>Web apps &amp; portals</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 06 End-to-End -->
+        <div class="svc-card svc-c6 reveal" id="svc-e2e">
+          <div class="svc-bar sb-mixed"></div>
+          <div class="svc-img-wrap">
+            <img src="assets/e2e.jpg" alt="End-to-End Applications" class="svc-img" loading="lazy"/>
+            <div class="svc-img-overlay"></div>
+            <span class="svc-num">06</span>
+          </div>
+          <div class="svc-body">
+            <div class="svc-icon si-blue">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            </div>
+            <h3 class="svc-title">End-to-End Applications</h3>
+            <p class="svc-desc">Full-cycle web, mobile, API, and cloud delivery with 24/7 support.</p>
+            <ul class="svc-feats">
+              <li>Full-stack &amp; mobile</li>
+              <li>Cloud deployment</li>
+              <li>Ongoing support</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 07 LG Digital Signage -->
+        <div class="svc-card svc-c7 reveal" id="svc-signage">
+          <div class="svc-bar sb-cyan"></div>
+          <div class="svc-img-wrap">
+            <img src="assets/lab.jpg" alt="LG Digital Signage Software" class="svc-img" loading="lazy"/>
+            <div class="svc-img-overlay"></div>
+            <span class="svc-num">07</span>
+          </div>
+          <div class="svc-body">
+            <div class="svc-icon si-cyan">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+            </div>
+            <h3 class="svc-title">LG Digital Signage</h3>
+            <p class="svc-desc">Per-display LG SuperSign licensing &amp; enterprise TV fleet setup.</p>
+            <ul class="svc-feats">
+              <li>SuperSign CMS: per display, 1–5 yr cloud/on-prem</li>
+              <li>Control+: up to 15,000 displays &amp; free control tier</li>
+              <li>Large/unlimited fleet: LG Business volume pricing</li>
+            </ul>
+            <button type="button" class="svc-demo-btn svc-demo-cyan" data-demo="tv">
+              <span class="demo-pulse"></span>
+              <span>See Demo</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════ WHY US ════════════════ -->
+  <section class="why-us" id="why-us">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label label-violet">Our Edge</div>
+        <h2 class="section-title">Why Choose <span class="gt-violet">Infynora</span></h2>
+        <p class="section-desc">We engineer competitive advantages, not just software.</p>
+      </div>
+
+      <div class="why-grid">
+        <div class="why-card wc-cyan reveal" id="wc-1">
+          <div class="why-icon wi-cyan">⚡</div>
+          <h3>Lightning Fast</h3>
+          <p>Agile development with rapid prototyping and deployment cycles. We move fast without breaking things.</p>
+        </div>
+        <div class="why-card wc-pink reveal" id="wc-2">
+          <div class="why-icon wi-pink">🧠</div>
+          <h3>AI-First Approach</h3>
+          <p>Every product is designed with artificial intelligence at its core, making your business smarter every day.</p>
+        </div>
+        <div class="why-card wc-teal reveal" id="wc-3">
+          <div class="why-icon wi-teal">👥</div>
+          <h3>Dedicated Team</h3>
+          <p>A committed team of engineers, designers, and AI specialists assigned exclusively to your project.</p>
+        </div>
+        <div class="why-card wc-violet reveal" id="wc-4">
+          <div class="why-icon wi-violet">🔐</div>
+          <h3>Enterprise Security</h3>
+          <p>Bank-grade security protocols with encryption, role-based access, and compliance-ready architectures.</p>
+        </div>
+        <div class="why-card wc-orange reveal" id="wc-5">
+          <div class="why-icon wi-orange">📈</div>
+          <h3>Scalable Architecture</h3>
+          <p>Cloud-native microservices handling millions of users. Scale seamlessly as your business grows.</p>
+        </div>
+        <div class="why-card wc-blue reveal" id="wc-6">
+          <div class="why-icon wi-blue">🛎️</div>
+          <h3>24/7 Support</h3>
+          <p>Round-the-clock technical support and monitoring ensuring your systems run at peak performance always.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════ PROCESS ════════════════ -->
+  <section class="process" id="process">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label label-teal">How We Work</div>
+        <h2 class="section-title">Our <span class="gt-teal">Process</span></h2>
+        <p class="section-desc">A proven, transparent workflow from idea to launch.</p>
+      </div>
+
+      <div class="process-steps">
+        <div class="proc-step reveal" id="proc-1">
+          <div class="proc-num pn-cyan">01</div>
+          <h3>Discovery &amp; Planning</h3>
+          <p>We deeply understand your goals and constraints to craft a perfect project roadmap and technical strategy.</p>
+        </div>
+        <div class="proc-step reveal" id="proc-2">
+          <div class="proc-num pn-violet">02</div>
+          <h3>Design &amp; Architecture</h3>
+          <p>UI/UX wireframes, system architecture, and technology stack selection — all reviewed and approved by you.</p>
+        </div>
+        <div class="proc-step reveal" id="proc-3">
+          <div class="proc-num pn-pink">03</div>
+          <h3>Agile Development</h3>
+          <p>Sprint-based builds with regular demos, real-time feedback integration, and full transparency throughout.</p>
+        </div>
+        <div class="proc-step reveal" id="proc-4">
+          <div class="proc-num pn-teal">04</div>
+          <h3>Launch &amp; Scale</h3>
+          <p>Rigorous QA, smooth deployment, and ongoing post-launch monitoring. We stay with you long after go-live.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════ CONTACT ════════════════ -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact-wrap">
+        <div class="contact-info reveal-l">
+          <div class="section-label label-orange">Get In Touch</div>
+          <h2 class="section-title">Ready to <span class="gt-pink">Transform</span><br/>Your Business?</h2>
+          <p class="contact-sub">Tell us about your project and let's build something extraordinary together.</p>
+
+          <div class="contact-items">
+            <div class="ci" id="ci-email">
+              <div class="ci-icon cii-cyan">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div>
+                <span class="ci-lbl">Email Us</span>
+                <a href="mailto:infynora1@gmail.com" class="ci-val">infynora1@gmail.com</a>
+              </div>
+            </div>
+            <div class="ci" id="ci-phone">
+              <div class="ci-icon cii-violet">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+              </div>
+              <div>
+                <span class="ci-lbl">Call Us</span>
+                <div class="ci-phones">
+                  <a href="tel:+9182997652" class="ci-val">+9182997652</a>
+                  <a href="tel:+9676797931" class="ci-val">+9676797931</a>
+                  <a href="tel:+9059464939" class="ci-val">+9059464939</a>
+                </div>
+              </div>
+            </div>
+            <div class="ci" id="ci-response">
+              <div class="ci-icon cii-pink">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </div>
+              <div>
+                <span class="ci-lbl">Response Time</span>
+                <span class="ci-val">Within 24 Hours</span>
+              </div>
+            </div>
+            <div class="ci" id="ci-global">
+              <div class="ci-icon cii-teal">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+              </div>
+              <div>
+                <span class="ci-lbl">Serving</span>
+                <span class="ci-val">Global Clients Worldwide</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap reveal-r">
+          <form class="cform" id="contact-form" novalidate>
+            <div class="fg">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" placeholder="John Smith" required autocomplete="name"/>
+            </div>
+            <div class="fg">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="john@company.com" required autocomplete="email"/>
+            </div>
+            <div class="fg">
+              <label for="service">Service Interested In</label>
+              <select id="service" name="service">
+                <option value="" disabled selected>Select a service</option>
+                <option value="pharma">Pharma Applications</option>
+                <option value="attendance">Attendance Management</option>
+                <option value="chatbot">AI Chatbots</option>
+                <option value="ai">AI Applications</option>
+                <option value="website">Premium Websites</option>
+                <option value="e2e">End-to-End Applications</option>
+                <option value="signage">LG Digital Signage</option>
+                <option value="other">Other / Multiple</option>
+              </select>
+            </div>
+            <div class="fg">
+              <label for="message">Your Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Tell us about your project..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-glow-cyan btn-full" id="submit-btn">
+              <span>Send Message</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+            <div class="form-ok" id="form-ok">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#06d6a0" stroke-width="2"><path d="M9 12l2 2 4-4M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              Message sent! We'll reply within 24 hours. ✨
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════ FOOTER ════════════════ -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+
+          <div class="footer-brand reveal">
+            <div class="footer-brand-logo">
+              <img src="assets/logo.png" alt="Infynora Logo" class="footer-logo-img"/>
+              <span class="f-logo-text">Infy<span class="f-logo-acc">nora</span></span>
+            </div>
+            <div class="footer-tagline-text">✦ Innovate Beyond Infinity ✦</div>
+            <p class="footer-desc-text">Building intelligent, scalable, and transformative digital solutions for enterprises worldwide. Your success is our mission.</p>
+            <div class="socials">
+              <a href="#" class="social-btn sb-ln" aria-label="LinkedIn" id="footer-linkedin">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+              </a>
+              <a href="#" class="social-btn sb-tw" aria-label="Twitter" id="footer-twitter">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg>
+              </a>
+              <a href="mailto:infynora1@gmail.com" class="social-btn sb-em" aria-label="Email" id="footer-email">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="footer-col reveal">
+            <h4>Services</h4>
+            <ul>
+              <li><a href="#services">Pharma Applications</a></li>
+              <li><a href="#services">Attendance Management</a></li>
+              <li><a href="#services">AI Chatbots</a></li>
+              <li><a href="#services">AI Applications</a></li>
+              <li><a href="#services">Premium Websites</a></li>
+              <li><a href="#services">End-to-End Solutions</a></li>
+              <li><a href="#services">LG Digital Signage</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col reveal">
+            <h4>Company</h4>
+            <ul>
+              <li><a href="#about">About Us</a></li>
+              <li><a href="#why-us">Why Infynora</a></li>
+              <li><a href="#process">Our Process</a></li>
+              <li><a href="#contact">Contact Us</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col reveal">
+            <h4>Contact</h4>
+            <ul>
+              <li>
+                <a href="mailto:infynora1@gmail.com" id="footer-contact-email">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                  infynora1@gmail.com
+                </a>
+              </li>
+              <li>
+                <a href="tel:+9182997652">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+                  +9182997652
+                </a>
+              </li>
+              <li>
+                <a href="tel:+9676797931">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+                  +9676797931
+                </a>
+              </li>
+              <li>
+                <a href="tel:+9059464939">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+                  +9059464939
+                </a>
+              </li>
+              <li><span>⏱ Response: 24 hours</span></li>
+              <li><span>🌍 Serving globally</span></li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2026 Infynora. All rights reserved. Crafted with ❤️ and AI.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ════════════════ ANIMATED DEMO MODAL ════════════════ -->
+  <div class="demo-modal" id="demo-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="demo-modal-title">
+    <div class="dm-backdrop" id="dm-backdrop"></div>
+    <div class="dm-dialog">
+      <div class="dm-header">
+        <div class="dm-title-group">
+          <span class="dm-badge" id="dm-badge">Live Product Demo</span>
+          <h3 id="dm-title">Interactive Walkthrough</h3>
+        </div>
+        <div class="dm-header-actions">
+          <button type="button" class="dm-ctrl-pill" id="dm-autoplay-btn" aria-label="Toggle autoplay">
+            <span class="dm-play-dot"></span>
+            <span id="dm-autoplay-label">Auto-Play: ON</span>
+          </button>
+          <span class="dm-counter" id="dm-counter">01 / 03</span>
+          <button type="button" class="dm-close" id="dm-close" aria-label="Close demo">&times;</button>
+        </div>
+      </div>
+
+      <div class="dm-stage">
+        <div class="dm-progress-track"><div class="dm-progress-bar" id="dm-progress-bar"></div></div>
+        <button type="button" class="dm-nav dm-prev" id="dm-prev" aria-label="Previous slide">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 18l-6-6 6-6"/></svg>
+        </button>
+        <div class="dm-viewport" id="dm-viewport">
+          <img src="" alt="" class="dm-slide-img" id="dm-slide-img"/>
+        </div>
+        <button type="button" class="dm-nav dm-next" id="dm-next" aria-label="Next slide">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M9 18l6-6-6-6"/></svg>
+        </button>
+      </div>
+
+      <div class="dm-caption-bar">
+        <div>
+          <h4 id="dm-slide-title"></h4>
+          <p id="dm-slide-desc"></p>
+        </div>
+        <span class="dm-tag" id="dm-slide-tag"></span>
+      </div>
+
+      <div class="dm-thumbs" id="dm-thumbs" role="tablist" aria-label="Demo screenshots"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
