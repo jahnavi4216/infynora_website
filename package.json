@@ -1,0 +1,9 @@
+{
+  "name": "infynora",
+  "version": "1.0.0",
+  "description": "Infynora Website",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
